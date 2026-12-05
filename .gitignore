@@ -1,0 +1,6 @@
+/target/
+/plugin.wasm
+/*.vpkg
+/.vanora/
+.env
+.env.*
